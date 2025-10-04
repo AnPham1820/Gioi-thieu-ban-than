@@ -1,0 +1,193 @@
+/* Header */
+Header {
+    box-shadow: 0 1px 10px 0 gray;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+}
+
+.Header-top {
+    background-color: var(--color-one);
+    color: var(--color-two);
+    font-size: 18px;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.Header-main {
+    background-color: #E8E7E9;
+    opacity: 0.9;
+}
+
+.Header-main .inner-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.Header-main .inner-logo img {
+    width: 100%;
+    height: 80px;
+    margin-right: 10px;
+}
+
+.Header-main .inner-menu ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+}
+
+.Header-main .inner-menu ul li {
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.Header-main .inner-menu ul li a {
+    color: var(--color-one);
+}
+
+.Header-main .inner-menu ul li a:hover {
+    color: #47b5ed;
+}
+
+.Header-main .inner-phone {
+    color: var(--color-text);
+    font-size: 18px;
+}
+
+.Header-main .inner-social ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+}
+
+.Header-main .inner-social ul li {
+    margin-left: 20px;
+}
+
+.Header-main .inner-social ul li a {
+    color: var(--color-one);
+    font-size: 24px;
+}
+
+.Header-main .inner-social ul li a :hover {
+    color: #47b5ed;
+}
+
+/* End header */
+
+/* Section one */
+.section-one {
+    margin: 0;
+    padding: 0;
+}
+
+.section-one .background {
+    background-image: url(background.jpg);
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+    opacity: 0.5;
+    background-attachment: fixed;
+}
+
+.section-one .inner-wrap {
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    padding-top: 40px;
+}
+
+.section-one .inner-wrap .inner-content {
+    margin-top: 150px;
+    width: 50%;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-one .inner-wrap .inner-content .inner-introduce {
+    background-color: #FEE5DB;
+    width: 80%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 5px 5px 15px gray;
+    text-shadow: 2px 2px 5px gray;
+    font-size: 18px;
+    opacity: 0.85;
+    transition: all 0.4s;
+}
+
+.section-one .inner-wrap .inner-content .inner-introduce:hover {
+    margin-top: -10px;
+    font-size: 18.2px;
+    width: 83%;
+    height: 83%;
+    box-shadow: 100px 100px 15px rgba(6, 0, 0, 0.3);
+    opacity: 0.9;
+}
+
+.section-one .inner-wrap .inner-content .inner-introduce h1 {
+    font-weight: 600;
+}
+
+.section-one .inner-wrap .inner-content .inner-introduce p {
+    font-weight: 500;
+    text-align: justify;
+}
+
+.section-one .inner-wrap .inner-image {
+    margin-top: 150px;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-one .inner-wrap .inner-image .inner-img {
+    margin-top: 30px;
+    width: 300px;
+    height: 500px;
+    border-radius: 8px;
+    box-shadow: 5px 5px 15px gray;
+    transform: rotate(5deg) scale(1.1);
+    opacity: 0.85;
+    transition: all 0.4s;
+}
+
+.section-one .inner-wrap .inner-image .inner-img:hover {
+    margin-top: -10px;
+    margin-top: 20px;
+    width: 310px;
+    height: 510px;
+    box-shadow: 100px 100px 15px rgba(6, 0, 0, 0.3);
+    opacity: 0.9;
+}
+
+.section-one .inner-wrap .inner-image .inner-img-2 img {
+    top: 150px;
+    right: 150px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    position: absolute;
+    transition: transform 0.6s ease;
+    opacity: 0.85;
+}
+
+.section-one .inner-wrap .inner-image .inner-img-2 img:hover {
+    transform: rotate(360deg);
+}
+
+/* End Section one */
